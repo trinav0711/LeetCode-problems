@@ -221,6 +221,7 @@ LeetCode problems solved to demonstrate and track progress
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/trinav0711/LeetCode-problems/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2352-equal-row-and-column-pairs](https://github.com/trinav0711/LeetCode-problems/tree/master/2352-equal-row-and-column-pairs) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinav0711/LeetCode-problems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2386-find-the-k-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2386-find-the-k-sum-of-an-array) |
 | [2392-build-a-matrix-with-conditions](https://github.com/trinav0711/LeetCode-problems/tree/master/2392-build-a-matrix-with-conditions) |
 | [2402-meeting-rooms-iii](https://github.com/trinav0711/LeetCode-problems/tree/master/2402-meeting-rooms-iii) |
 | [2416-sum-of-prefix-scores-of-strings](https://github.com/trinav0711/LeetCode-problems/tree/master/2416-sum-of-prefix-scores-of-strings) |
@@ -346,6 +347,7 @@ LeetCode problems solved to demonstrate and track progress
 | [2242-maximum-score-of-a-node-sequence](https://github.com/trinav0711/LeetCode-problems/tree/master/2242-maximum-score-of-a-node-sequence) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/trinav0711/LeetCode-problems/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinav0711/LeetCode-problems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2386-find-the-k-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2386-find-the-k-sum-of-an-array) |
 | [2402-meeting-rooms-iii](https://github.com/trinav0711/LeetCode-problems/tree/master/2402-meeting-rooms-iii) |
 | [2421-number-of-good-paths](https://github.com/trinav0711/LeetCode-problems/tree/master/2421-number-of-good-paths) |
 | [2542-maximum-subsequence-score](https://github.com/trinav0711/LeetCode-problems/tree/master/2542-maximum-subsequence-score) |
@@ -1475,6 +1477,7 @@ LeetCode problems solved to demonstrate and track progress
 | [2034-stock-price-fluctuation](https://github.com/trinav0711/LeetCode-problems/tree/master/2034-stock-price-fluctuation) |
 | [2336-smallest-number-in-infinite-set](https://github.com/trinav0711/LeetCode-problems/tree/master/2336-smallest-number-in-infinite-set) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinav0711/LeetCode-problems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2386-find-the-k-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2386-find-the-k-sum-of-an-array) |
 | [2402-meeting-rooms-iii](https://github.com/trinav0711/LeetCode-problems/tree/master/2402-meeting-rooms-iii) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/trinav0711/LeetCode-problems/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2542-maximum-subsequence-score](https://github.com/trinav0711/LeetCode-problems/tree/master/2542-maximum-subsequence-score) |
