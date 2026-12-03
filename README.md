@@ -214,6 +214,7 @@ LeetCode problems solved to demonstrate and track progress
 | [2172-maximum-and-sum-of-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2172-maximum-and-sum-of-array) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/trinav0711/LeetCode-problems/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/trinav0711/LeetCode-problems/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2242-maximum-score-of-a-node-sequence](https://github.com/trinav0711/LeetCode-problems/tree/master/2242-maximum-score-of-a-node-sequence) |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/trinav0711/LeetCode-problems/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2352-equal-row-and-column-pairs](https://github.com/trinav0711/LeetCode-problems/tree/master/2352-equal-row-and-column-pairs) |
@@ -525,6 +526,7 @@ LeetCode problems solved to demonstrate and track progress
 | [2101-detonate-the-maximum-bombs](https://github.com/trinav0711/LeetCode-problems/tree/master/2101-detonate-the-maximum-bombs) |
 | [2162-minimum-cost-to-set-cooking-time](https://github.com/trinav0711/LeetCode-problems/tree/master/2162-minimum-cost-to-set-cooking-time) |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/trinav0711/LeetCode-problems/tree/master/2178-maximum-split-of-positive-even-integers) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/trinav0711/LeetCode-problems/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/trinav0711/LeetCode-problems/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3733-minimum-time-to-complete-all-deliveries](https://github.com/trinav0711/LeetCode-problems/tree/master/3733-minimum-time-to-complete-all-deliveries) |
@@ -831,6 +833,7 @@ LeetCode problems solved to demonstrate and track progress
 | [1603-design-parking-system](https://github.com/trinav0711/LeetCode-problems/tree/master/1603-design-parking-system) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/trinav0711/LeetCode-problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/trinav0711/LeetCode-problems/tree/master/1929-concatenation-of-array) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2352-equal-row-and-column-pairs](https://github.com/trinav0711/LeetCode-problems/tree/master/2352-equal-row-and-column-pairs) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinav0711/LeetCode-problems/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2390-removing-stars-from-a-string](https://github.com/trinav0711/LeetCode-problems/tree/master/2390-removing-stars-from-a-string) |
@@ -1433,6 +1436,7 @@ LeetCode problems solved to demonstrate and track progress
 | ------- |
 | [0062-unique-paths](https://github.com/trinav0711/LeetCode-problems/tree/master/0062-unique-paths) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/trinav0711/LeetCode-problems/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -1513,6 +1517,7 @@ LeetCode problems solved to demonstrate and track progress
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/trinav0711/LeetCode-problems/tree/master/0258-add-digits) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/trinav0711/LeetCode-problems/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/trinav0711/LeetCode-problems/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Brainteaser
