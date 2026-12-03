@@ -209,6 +209,7 @@ LeetCode problems solved to demonstrate and track progress
 | [2013-detect-squares](https://github.com/trinav0711/LeetCode-problems/tree/master/2013-detect-squares) |
 | [2018-check-if-word-can-be-placed-in-crossword](https://github.com/trinav0711/LeetCode-problems/tree/master/2018-check-if-word-can-be-placed-in-crossword) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/trinav0711/LeetCode-problems/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/trinav0711/LeetCode-problems/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2101-detonate-the-maximum-bombs](https://github.com/trinav0711/LeetCode-problems/tree/master/2101-detonate-the-maximum-bombs) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/trinav0711/LeetCode-problems/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2135-count-words-obtained-after-adding-a-letter](https://github.com/trinav0711/LeetCode-problems/tree/master/2135-count-words-obtained-after-adding-a-letter) |
@@ -607,6 +608,7 @@ LeetCode problems solved to demonstrate and track progress
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/trinav0711/LeetCode-problems/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1871-jump-game-vii](https://github.com/trinav0711/LeetCode-problems/tree/master/1871-jump-game-vii) |
 | [1937-maximum-number-of-points-with-cost](https://github.com/trinav0711/LeetCode-problems/tree/master/1937-maximum-number-of-points-with-cost) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/trinav0711/LeetCode-problems/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2172-maximum-and-sum-of-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2172-maximum-and-sum-of-array) |
 | [2707-extra-characters-in-a-string](https://github.com/trinav0711/LeetCode-problems/tree/master/2707-extra-characters-in-a-string) |
 | [3225-maximum-score-from-grid-operations](https://github.com/trinav0711/LeetCode-problems/tree/master/3225-maximum-score-from-grid-operations) |
@@ -701,6 +703,7 @@ LeetCode problems solved to demonstrate and track progress
 | [1140-stone-game-ii](https://github.com/trinav0711/LeetCode-problems/tree/master/1140-stone-game-ii) |
 | [1732-find-the-highest-altitude](https://github.com/trinav0711/LeetCode-problems/tree/master/1732-find-the-highest-altitude) |
 | [1871-jump-game-vii](https://github.com/trinav0711/LeetCode-problems/tree/master/1871-jump-game-vii) |
+| [2100-find-good-days-to-rob-the-bank](https://github.com/trinav0711/LeetCode-problems/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2574-left-and-right-sum-differences](https://github.com/trinav0711/LeetCode-problems/tree/master/2574-left-and-right-sum-differences) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/trinav0711/LeetCode-problems/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [3225-maximum-score-from-grid-operations](https://github.com/trinav0711/LeetCode-problems/tree/master/3225-maximum-score-from-grid-operations) |
