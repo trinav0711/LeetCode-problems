@@ -639,6 +639,7 @@ LeetCode problems solved to demonstrate and track progress
 | [0846-hand-of-straights](https://github.com/trinav0711/LeetCode-problems/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/trinav0711/LeetCode-problems/tree/master/0860-lemonade-change) |
 | [0881-boats-to-save-people](https://github.com/trinav0711/LeetCode-problems/tree/master/0881-boats-to-save-people) |
+| [1405-longest-happy-string](https://github.com/trinav0711/LeetCode-problems/tree/master/1405-longest-happy-string) |
 | [1710-maximum-units-on-a-truck](https://github.com/trinav0711/LeetCode-problems/tree/master/1710-maximum-units-on-a-truck) |
 | [1899-merge-triplets-to-form-target-triplet](https://github.com/trinav0711/LeetCode-problems/tree/master/1899-merge-triplets-to-form-target-triplet) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/trinav0711/LeetCode-problems/tree/master/1996-the-number-of-weak-characters-in-the-game) |
@@ -794,6 +795,7 @@ LeetCode problems solved to demonstrate and track progress
 | [1071-greatest-common-divisor-of-strings](https://github.com/trinav0711/LeetCode-problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1143-longest-common-subsequence](https://github.com/trinav0711/LeetCode-problems/tree/master/1143-longest-common-subsequence) |
 | [1268-search-suggestions-system](https://github.com/trinav0711/LeetCode-problems/tree/master/1268-search-suggestions-system) |
+| [1405-longest-happy-string](https://github.com/trinav0711/LeetCode-problems/tree/master/1405-longest-happy-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/trinav0711/LeetCode-problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/trinav0711/LeetCode-problems/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/trinav0711/LeetCode-problems/tree/master/1768-merge-strings-alternately) |
@@ -1470,6 +1472,7 @@ LeetCode problems solved to demonstrate and track progress
 | [1046-last-stone-weight](https://github.com/trinav0711/LeetCode-problems/tree/master/1046-last-stone-weight) |
 | [1094-car-pooling](https://github.com/trinav0711/LeetCode-problems/tree/master/1094-car-pooling) |
 | [1268-search-suggestions-system](https://github.com/trinav0711/LeetCode-problems/tree/master/1268-search-suggestions-system) |
+| [1405-longest-happy-string](https://github.com/trinav0711/LeetCode-problems/tree/master/1405-longest-happy-string) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/trinav0711/LeetCode-problems/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1631-path-with-minimum-effort](https://github.com/trinav0711/LeetCode-problems/tree/master/1631-path-with-minimum-effort) |
 | [1834-single-threaded-cpu](https://github.com/trinav0711/LeetCode-problems/tree/master/1834-single-threaded-cpu) |
