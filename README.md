@@ -233,6 +233,7 @@ LeetCode problems solved to demonstrate and track progress
 | [2574-left-and-right-sum-differences](https://github.com/trinav0711/LeetCode-problems/tree/master/2574-left-and-right-sum-differences) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/trinav0711/LeetCode-problems/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2707-extra-characters-in-a-string](https://github.com/trinav0711/LeetCode-problems/tree/master/2707-extra-characters-in-a-string) |
+| [2709-greatest-common-divisor-traversal](https://github.com/trinav0711/LeetCode-problems/tree/master/2709-greatest-common-divisor-traversal) |
 | [3225-maximum-score-from-grid-operations](https://github.com/trinav0711/LeetCode-problems/tree/master/3225-maximum-score-from-grid-operations) |
 | [3413-maximum-coins-from-k-consecutive-bags](https://github.com/trinav0711/LeetCode-problems/tree/master/3413-maximum-coins-from-k-consecutive-bags) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/trinav0711/LeetCode-problems/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
@@ -539,6 +540,7 @@ LeetCode problems solved to demonstrate and track progress
 | [2162-minimum-cost-to-set-cooking-time](https://github.com/trinav0711/LeetCode-problems/tree/master/2162-minimum-cost-to-set-cooking-time) |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/trinav0711/LeetCode-problems/tree/master/2178-maximum-split-of-positive-even-integers) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2709-greatest-common-divisor-traversal](https://github.com/trinav0711/LeetCode-problems/tree/master/2709-greatest-common-divisor-traversal) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/trinav0711/LeetCode-problems/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/trinav0711/LeetCode-problems/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 | [3733-minimum-time-to-complete-all-deliveries](https://github.com/trinav0711/LeetCode-problems/tree/master/3733-minimum-time-to-complete-all-deliveries) |
@@ -1323,6 +1325,7 @@ LeetCode problems solved to demonstrate and track progress
 | [1584-min-cost-to-connect-all-points](https://github.com/trinav0711/LeetCode-problems/tree/master/1584-min-cost-to-connect-all-points) |
 | [1631-path-with-minimum-effort](https://github.com/trinav0711/LeetCode-problems/tree/master/1631-path-with-minimum-effort) |
 | [2421-number-of-good-paths](https://github.com/trinav0711/LeetCode-problems/tree/master/2421-number-of-good-paths) |
+| [2709-greatest-common-divisor-traversal](https://github.com/trinav0711/LeetCode-problems/tree/master/2709-greatest-common-divisor-traversal) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -1545,6 +1548,7 @@ LeetCode problems solved to demonstrate and track progress
 | ------- |
 | [0258-add-digits](https://github.com/trinav0711/LeetCode-problems/tree/master/0258-add-digits) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/trinav0711/LeetCode-problems/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2709-greatest-common-divisor-traversal](https://github.com/trinav0711/LeetCode-problems/tree/master/2709-greatest-common-divisor-traversal) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/trinav0711/LeetCode-problems/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/trinav0711/LeetCode-problems/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
 ## Brainteaser
@@ -1774,4 +1778,16 @@ LeetCode problems solved to demonstrate and track progress
 |  |
 | ------- |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/trinav0711/LeetCode-problems/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
+## Prime Factorization
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/trinav0711/LeetCode-problems/tree/master/2709-greatest-common-divisor-traversal) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/trinav0711/LeetCode-problems/tree/master/2709-greatest-common-divisor-traversal) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2709-greatest-common-divisor-traversal](https://github.com/trinav0711/LeetCode-problems/tree/master/2709-greatest-common-divisor-traversal) |
 <!---LeetCode Topics End-->
