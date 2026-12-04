@@ -152,6 +152,7 @@ LeetCode problems solved to demonstrate and track progress
 | [0735-asteroid-collision](https://github.com/trinav0711/LeetCode-problems/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/trinav0711/LeetCode-problems/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/trinav0711/LeetCode-problems/tree/master/0746-min-cost-climbing-stairs) |
+| [0752-open-the-lock](https://github.com/trinav0711/LeetCode-problems/tree/master/0752-open-the-lock) |
 | [0778-swim-in-rising-water](https://github.com/trinav0711/LeetCode-problems/tree/master/0778-swim-in-rising-water) |
 | [0792-number-of-matching-subsequences](https://github.com/trinav0711/LeetCode-problems/tree/master/0792-number-of-matching-subsequences) |
 | [0815-bus-routes](https://github.com/trinav0711/LeetCode-problems/tree/master/0815-bus-routes) |
@@ -412,6 +413,7 @@ LeetCode problems solved to demonstrate and track progress
 | [0706-design-hashmap](https://github.com/trinav0711/LeetCode-problems/tree/master/0706-design-hashmap) |
 | [0721-accounts-merge](https://github.com/trinav0711/LeetCode-problems/tree/master/0721-accounts-merge) |
 | [0726-number-of-atoms](https://github.com/trinav0711/LeetCode-problems/tree/master/0726-number-of-atoms) |
+| [0752-open-the-lock](https://github.com/trinav0711/LeetCode-problems/tree/master/0752-open-the-lock) |
 | [0763-partition-labels](https://github.com/trinav0711/LeetCode-problems/tree/master/0763-partition-labels) |
 | [0792-number-of-matching-subsequences](https://github.com/trinav0711/LeetCode-problems/tree/master/0792-number-of-matching-subsequences) |
 | [0815-bus-routes](https://github.com/trinav0711/LeetCode-problems/tree/master/0815-bus-routes) |
@@ -783,6 +785,7 @@ LeetCode problems solved to demonstrate and track progress
 | [0680-valid-palindrome-ii](https://github.com/trinav0711/LeetCode-problems/tree/master/0680-valid-palindrome-ii) |
 | [0721-accounts-merge](https://github.com/trinav0711/LeetCode-problems/tree/master/0721-accounts-merge) |
 | [0726-number-of-atoms](https://github.com/trinav0711/LeetCode-problems/tree/master/0726-number-of-atoms) |
+| [0752-open-the-lock](https://github.com/trinav0711/LeetCode-problems/tree/master/0752-open-the-lock) |
 | [0763-partition-labels](https://github.com/trinav0711/LeetCode-problems/tree/master/0763-partition-labels) |
 | [0777-swap-adjacent-in-lr-string](https://github.com/trinav0711/LeetCode-problems/tree/master/0777-swap-adjacent-in-lr-string) |
 | [0792-number-of-matching-subsequences](https://github.com/trinav0711/LeetCode-problems/tree/master/0792-number-of-matching-subsequences) |
@@ -1211,6 +1214,7 @@ LeetCode problems solved to demonstrate and track progress
 | [0695-max-area-of-island](https://github.com/trinav0711/LeetCode-problems/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/trinav0711/LeetCode-problems/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/trinav0711/LeetCode-problems/tree/master/0743-network-delay-time) |
+| [0752-open-the-lock](https://github.com/trinav0711/LeetCode-problems/tree/master/0752-open-the-lock) |
 | [0778-swim-in-rising-water](https://github.com/trinav0711/LeetCode-problems/tree/master/0778-swim-in-rising-water) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/trinav0711/LeetCode-problems/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0815-bus-routes](https://github.com/trinav0711/LeetCode-problems/tree/master/0815-bus-routes) |
@@ -1745,4 +1749,8 @@ LeetCode problems solved to demonstrate and track progress
 |  |
 | ------- |
 | [1095-find-in-mountain-array](https://github.com/trinav0711/LeetCode-problems/tree/master/1095-find-in-mountain-array) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0752-open-the-lock](https://github.com/trinav0711/LeetCode-problems/tree/master/0752-open-the-lock) |
 <!---LeetCode Topics End-->
