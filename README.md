@@ -179,6 +179,7 @@ LeetCode problems solved to demonstrate and track progress
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/trinav0711/LeetCode-problems/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1046-last-stone-weight](https://github.com/trinav0711/LeetCode-problems/tree/master/1046-last-stone-weight) |
 | [1048-longest-string-chain](https://github.com/trinav0711/LeetCode-problems/tree/master/1048-longest-string-chain) |
+| [1049-last-stone-weight-ii](https://github.com/trinav0711/LeetCode-problems/tree/master/1049-last-stone-weight-ii) |
 | [1094-car-pooling](https://github.com/trinav0711/LeetCode-problems/tree/master/1094-car-pooling) |
 | [1095-find-in-mountain-array](https://github.com/trinav0711/LeetCode-problems/tree/master/1095-find-in-mountain-array) |
 | [1105-filling-bookcase-shelves](https://github.com/trinav0711/LeetCode-problems/tree/master/1105-filling-bookcase-shelves) |
@@ -601,6 +602,7 @@ LeetCode problems solved to demonstrate and track progress
 | [0918-maximum-sum-circular-subarray](https://github.com/trinav0711/LeetCode-problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [0978-longest-turbulent-subarray](https://github.com/trinav0711/LeetCode-problems/tree/master/0978-longest-turbulent-subarray) |
 | [1048-longest-string-chain](https://github.com/trinav0711/LeetCode-problems/tree/master/1048-longest-string-chain) |
+| [1049-last-stone-weight-ii](https://github.com/trinav0711/LeetCode-problems/tree/master/1049-last-stone-weight-ii) |
 | [1105-filling-bookcase-shelves](https://github.com/trinav0711/LeetCode-problems/tree/master/1105-filling-bookcase-shelves) |
 | [1137-n-th-tribonacci-number](https://github.com/trinav0711/LeetCode-problems/tree/master/1137-n-th-tribonacci-number) |
 | [1140-stone-game-ii](https://github.com/trinav0711/LeetCode-problems/tree/master/1140-stone-game-ii) |
@@ -1570,6 +1572,7 @@ LeetCode problems solved to demonstrate and track progress
 | [0416-partition-equal-subset-sum](https://github.com/trinav0711/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/trinav0711/LeetCode-problems/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/trinav0711/LeetCode-problems/tree/master/0518-coin-change-ii) |
+| [1049-last-stone-weight-ii](https://github.com/trinav0711/LeetCode-problems/tree/master/1049-last-stone-weight-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -1624,6 +1627,7 @@ LeetCode problems solved to demonstrate and track progress
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/trinav0711/LeetCode-problems/tree/master/0416-partition-equal-subset-sum) |
 | [0494-target-sum](https://github.com/trinav0711/LeetCode-problems/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/trinav0711/LeetCode-problems/tree/master/1049-last-stone-weight-ii) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
